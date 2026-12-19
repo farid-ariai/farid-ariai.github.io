@@ -68,6 +68,8 @@ Tutor postgraduate students in Python programming, algorithmic thinking and soft
 **Software Developer**<br>
 *Neyestan Rayaneh, Mashhad, Iran · September 2015–January 2024*
 
+- Developed and maintained client applications using C++ and Microsoft SQL Server.
+
 ## Technical Skills
 
 <dl class="cv-skills">
