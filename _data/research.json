@@ -1,5 +1,13 @@
 {
-  "profile": "My research focuses on information retrieval and the evaluation of large language models. I study how models use legal evidence and how fine-tuning and quantisation affect their answers.",
+  "profile": "PhD candidate in Data Science at The University of Queensland with eight years of professional experience in software development. My research focuses on information retrieval, NLP and LLM evaluation, particularly in legal applications. I investigate knowledge graphs, instruction tuning and model quantisation. My broader interests include reasoning, efficient inference and benchmark development for agentic and multimodal AI.",
+  "skills": [
+    { "group": "Programming", "items": "Python, SQL, C++" },
+    { "group": "Machine Learning Frameworks", "items": "PyTorch, Hugging Face Transformers" },
+    { "group": "LLM Training and Inference", "items": "Fine-tuning, Instruction Tuning, QLoRA, Quantisation, GGUF, vLLM, llama.cpp" },
+    { "group": "Information Retrieval and Knowledge Graphs", "items": "Sparse and Dense Retrieval, Reranking, Neo4j" },
+    { "group": "LLM Evaluation", "items": "Benchmarking, Error Analysis, LLM-as-a-Judge, Human Evaluation" },
+    { "group": "Computing Environments", "items": "Linux, HPC, Slurm" }
+  ],
   "projects": [
     {
       "id": "legal-rag",

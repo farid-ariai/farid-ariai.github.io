@@ -68,6 +68,15 @@ Tutor postgraduate students in Python programming, algorithmic thinking and soft
 **Software Developer**<br>
 *Neyestan Rayaneh, Mashhad, Iran · September 2015–January 2024*
 
+## Technical Skills
+
+<dl class="cv-skills">
+{% for skill in site.data.research.skills %}
+  <dt>{{ skill.group | escape }}</dt>
+  <dd>{{ skill.items | escape }}</dd>
+{% endfor %}
+</dl>
+
 ## Languages
 
 Persian (native) and English (professional and academic proficiency).
