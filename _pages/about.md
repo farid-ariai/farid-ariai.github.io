@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="profile-page">
   <header class="home-intro">
-    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Farid Ariai" width="1000" height="1333" fetchpriority="high">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Farid Ariai" width="600" height="800" fetchpriority="high">
     <div class="home-identity">
       <h1>{{ site.author.name }}</h1>
       <p>PhD candidate in Data Science<br><a href="https://www.uq.edu.au/">The University of Queensland</a></p>
