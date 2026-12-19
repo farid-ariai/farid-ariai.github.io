@@ -209,6 +209,22 @@
   .visible-links {
     display: table;
 
+    @media (max-width: 44rem) {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      column-gap: 0.5rem;
+      max-width: 23.5rem;
+
+      li.masthead__menu-item--lg { display: none; }
+      a { margin: 0; }
+    }
+
+    @media (max-width: 22rem) {
+      font-size: 0.9rem;
+    }
+
     li {
       display: table-cell;
       vertical-align: middle;
