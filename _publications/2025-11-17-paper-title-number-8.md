@@ -2,8 +2,11 @@
 title: "Natural Language Processing for the Legal Domain: A Survey of Tasks, Datasets, Models, and Challenges"
 collection: "publications"
 category: "manuscripts"
-permalink: "/publication/2025-11-17-paper-title-number-8"
-date: "2025-11-14"
+permalink: "/publication/legal-nlp-survey/"
+redirect_from:
+  - /publication/2025-11-17-paper-title-number-8
+# Online publication date. The print issue followed in April 2026.
+date: "2025-12-06"
 authors: ["Ariai, F.", "Mackenzie, J.", "Demartini, G."]
 venue: "ACM Computing Surveys"
 volume: "58"

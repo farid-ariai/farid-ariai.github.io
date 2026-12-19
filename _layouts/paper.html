@@ -1,0 +1,6 @@
+---
+layout: profile
+---
+<p class="paper-citation">{% include publication-citation.html post=page omit_title=true %}</p>
+{{ content }}
+{% if page.paperurl %}<p><a href="{{ page.paperurl | escape }}">Read the paper (PDF)</a></p>{% endif %}

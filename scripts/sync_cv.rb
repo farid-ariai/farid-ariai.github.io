@@ -32,11 +32,11 @@ blocks['PROJECTS'] = research.fetch('projects').map do |project|
 end.join("\n\n")
 blocks['SKILLS'] = (['\\begin{itemize}'] + research.fetch('skills').map do |skill|
   "  \\item \\textbf{#{tex(skill.fetch('group'))}:} #{tex(skill.fetch('items'))}"
-end + ['  \\item \\textbf{Languages:} Persian (native); English (professional / academic proficiency)',
+end + ['  \\item \\textbf{Languages:} Persian (native) and English (professional and academic proficiency)',
        '\\end{itemize}']).join("\n")
 
 index = 1
-blocks['PUBLICATIONS'] = [['manuscripts', 'Journal articles'], ['conferences', 'Conference proceedings']].map do |category, heading|
+blocks['PUBLICATIONS'] = [['manuscripts', 'Journal articles'], ['conferences', 'Conference papers']].map do |category, heading|
   entries = publications.select { |publication| publication['category'] == category }
                         .sort_by { |publication| publication.fetch('date').to_s }.reverse
   lines = ["\\textit{\\small #{heading}}", "\\begin{enumerate}[leftmargin=1.5em, itemsep=4pt, topsep=2pt, start=#{index}]"]
@@ -71,7 +71,7 @@ blocks.each do |name, content|
 end
 if check
   abort 'The CV differs from the shared records; run scripts/sync_cv.rb.' unless original == updated
-  puts 'CV profile, six projects, technical skills and four publications match the shared records.'
+  puts "CV profile, #{research.fetch('projects').length} projects, technical skills and #{publications.length} publications match the shared records."
 else
   File.write(cv_path, updated)
   puts "Updated #{cv_path}"

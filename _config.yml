@@ -8,11 +8,11 @@
 
 # Basic Site Settings
 locale                   : "en-AU"
-title                    : "Farid's Homepage"
+title                    : "Farid Ariai"
 site_theme               : "default"
 title_separator          : "-"
 name                     : &name "Farid Ariai"
-description              : &description "Farid Ariai — PhD Candidate in Data Science at The University of Queensland, specialising in Legal NLP and LLM evaluation."
+description              : &description "Farid Ariai — PhD Candidate in Data Science at The University of Queensland, researching information retrieval and language model evaluation, with applications in law."
 url                      : https://farid-ariai.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "farid-ariai/farid-ariai.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "prof_pic.jpg"
   name             : "Farid Ariai"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Candidate in Data Science | Legal NLP and LLM Evaluation"
+  bio              : "PhD Candidate in Data Science | Information Retrieval and LLM Evaluation"
   location         : "Brisbane, QLD, Australia"
   employer         : "The University of Queensland"
   uri              : # URL
@@ -91,7 +91,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
@@ -121,7 +121,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true
   path                   : # blank (default) uses feed.xml
 
 
@@ -160,7 +160,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -173,6 +172,23 @@ exclude:
   - assets/js/plugins
   - assets/js/vendor
   - CHANGELOG
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - _talks
+  - images/3953273590_704e3899d5_m.jpg
+  - images/500x300.png
+  - images/bio-photo*.jpg
+  - images/editing-talk.png
+  - images/foo-bar-identity*.jpg
+  - images/homepage.png
+  - images/image-alignment*.jpg
+  - images/paragraph-*.png
+  - images/themes
   - Capfile
   - config
   - cv.tex
@@ -217,78 +233,24 @@ kramdown:
   enable_coderay: false
 
 
-# These settings control the types of collections used by the template
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
 
-
-# These settings control how pages and collections are included in the site
+# Publication pages
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
-  # _pages
   - scope:
       path: ""
       type: pages
     values:
       layout: single
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
   - scope:
       path: ""
       type: publications
     values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
-
+      layout: paper
 
 # Sass/SCSS
 sass:

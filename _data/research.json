@@ -1,79 +1,80 @@
 {
-  "headline": "PhD Candidate in Data Science | Legal NLP and LLM Evaluation",
-  "profile": "PhD candidate in Data Science at The University of Queensland, specialising in Legal NLP, LLM evaluation and efficient inference. Research spans legal retrieval-augmented generation, parameter-efficient fine-tuning, quantisation and human–AI interaction. Combines controlled experimentation with research software development, GPU/HPC workflows and human-in-the-loop evaluation.",
-  "themes": [
-    {
-      "title": "Legal NLP and retrieval",
-      "description": "Studying how legal information is represented, retrieved and used by language models, including legal RAG, entity supervision and domain adaptation."
-    },
-    {
-      "title": "Efficient and reliable LLMs",
-      "description": "Evaluating quantisation, inference and output reliability through controlled experiments, statistical analysis and deployment-relevant resource measurements."
-    },
-    {
-      "title": "Human–AI interaction",
-      "description": "Building and evaluating systems for AI-assisted civic participation and educational feedback, with human annotation and behavioural evidence informing the evaluation."
-    }
-  ],
+  "profile": "I build search systems, fine-tune language models and evaluate how they use evidence. My PhD research spans information retrieval, knowledge graphs and model quantisation. My broader interests include agentic and multimodal AI and the development of open benchmarks for evaluating these systems.",
   "projects": [
     {
       "id": "legal-rag",
-      "title": "Legal RAG: Retrieval Cues and Graph Structure",
-      "type": "Legal retrieval research and experimental infrastructure",
-      "description": "This project investigates whether the performance of graph-backed legal retrieval is explained by graph structure or by LLM-generated retrieval cues. It combines legal information extraction, Neo4j, dense and lexical retrieval, and controlled evaluation on bar-exam and housing-law questions, with particular attention to dataset provenance and the retriever's actual behaviour.",
+      "area": "Legal language models",
+      "title": "Evidence retrieval for legal question answering",
+      "heading": "Information retrieval and knowledge graphs",
+      "description": "I designed a legal knowledge graph in Neo4j and co-developed a retrieval-augmented generation (RAG) pipeline. I compared weighted graph queries with BM25 and dense retrieval on two collections of legal texts. One contains 772,001 passages for bar exam questions. The other contains 1.84 million statutes for housing law questions. I evaluated the evidence each method retrieved and the answers produced by seven language models.",
       "cv_bullets": [
-        "Co-developed a Legal RAG pipeline combining LLM-based information extraction, Neo4j, dense/BM25 retrieval, reranking and controlled tests of retrieval cues versus graph structure.",
-        "Contributed reproducible retrieval and evaluation infrastructure covering a 772,001-passage legal corpus and 4,584 HousingQA questions across 47 jurisdictions."
-      ]
-    },
-    {
-      "id": "mjl-ner",
-      "title": "MJL-NER: Legal Entity Supervision in LLMs",
-      "type": "Controlled Legal NLP experiments and model adaptation",
-      "description": "MJL-NER examines whether legal-entity supervision helps language models with legal question answering and document classification. The project combines QLoRA fine-tuning, vLLM inference and controlled evaluation on CaseHOLD and MultiEURLEX. Token-matched training conditions and citation-level counterfactuals test whether apparent effects reflect useful entity supervision, differences in training allocation, or associations that do not translate into model reliance.",
-      "cv_bullets": [
-        "Co-developed controlled experiments on legal-entity supervision using QLoRA fine-tuning, vLLM inference, token-matched training and legal-citation counterfactuals.",
-        "Contributed to evaluation across CaseHOLD and MultiEURLEX, including two 7B model families, three seeds and a reconstructed 197-document legal-entity resource."
+        "Designed a legal knowledge graph in Neo4j and co-developed a retrieval-augmented generation pipeline with BM25, dense retrieval and reranking.",
+        "Evaluated retrieval and answer accuracy on 1,071 bar exam questions and on 4,584 HousingQA questions from 47 jurisdictions."
       ]
     },
     {
       "id": "legal-quantisation",
-      "title": "Quantisation Limits of LLMs for Legal NLP",
-      "type": "Efficient inference and empirical LLM evaluation",
-      "description": "This project studies the quality–resource trade-offs of post-training quantisation for legal language tasks. It evaluates six core model configurations from 7B to 72B parameters across LEDGAR, CaseHOLD and EURLEX, from FP8 to sub-2-bit variants. The analysis goes beyond aggregate scores to examine structured-output validity, checkpoint size, task-specific failures and differences between inference backends.",
+      "area": "Legal language models",
+      "title": "Quantisation and error analysis in legal language models",
+      "heading": "Quantisation and model evaluation",
+      "description": "I built an evaluation framework for 48 checkpoints across six model configurations ranging from 7B to 72B parameters. I measured checkpoint size and tracked changes in individual answers on CaseHOLD and LEDGAR. I also compared how two automated judges classified the errors, including cases where models switched between two wrong answers.",
       "cv_bullets": [
-        "Built a configurable evaluation framework for six open LLM configurations from 7B to 72B parameters, comparing post-training quantisation from FP8 to sub-2-bit variants.",
-        "Executed and analysed 159 full-test result cells across LEDGAR, CaseHOLD and EURLEX, with paired statistical testing, structured-output audits, checkpoint-footprint measurement and backend controls."
+        "Evaluated 48 model checkpoints from 7B to 72B parameters, tracking checkpoint size, CaseHOLD accuracy, LEDGAR macro-F1 and individual answer changes.",
+        "Compared vLLM and llama.cpp using identical model weights but different input limits for two Qwen model families."
+      ]
+    },
+    {
+      "id": "mjl-ner",
+      "area": "Legal language models",
+      "title": "MJL-NER and legal entity supervision",
+      "heading": "Fine-tuning with legal entity annotations",
+      "description": "I study whether training models to identify people, dates and legal references helps them select judicial holdings or classify legislation. In MJL-NER, I compare models trained to annotate passages with models trained to copy the same text. The collection contains 800 passages drawn equally from US court opinions and EU legislation.",
+      "cv_bullets": [
+        "Fine-tuned Llama 3.1 8B across multiple GPUs using PyTorch FSDP on Amazon SageMaker. Co-developed QLoRA experiments on two 7B model families.",
+        "Test whether entity annotations help models on CaseHOLD and MultiEURLEX using a corpus of 800 passages from US court opinions and EU legislation."
       ]
     },
     {
       "id": "consultation-drafting",
-      "title": "LLM-Assisted Swiss Consultation Drafting",
-      "type": "Experimental LLM platform and study infrastructure",
-      "description": "This project develops research infrastructure for studying LLM-assisted participation in Swiss public consultations. The platform supports streamed, multi-turn conversations, participant-linked transcripts and detailed usage records. Its engineering includes transactional study-budget controls, recovery-aware multi-VM accounting, and representative cost and load testing, supporting a planned study of how AI assistance affects drafting and participant experience.",
+      "area": "AI and civic participation",
+      "title": "AI-assisted drafting in Swiss public consultations",
+      "heading": "AI assistance in Swiss public consultations",
+      "description": "I built software that lets participants ask questions and draft contributions during a Swiss public consultation. I now combine surveys with chatbot conversations, discussion posts and the editing history of shared drafts. I study who uses the tools, when they use them and whether wording from conversations appears in later contributions.",
       "cv_bullets": [
-        "Developed an LLM-assisted consultation-drafting backend with FastAPI, PostgreSQL and SSE streaming, including participant-linked transcripts and usage telemetry.",
-        "Engineered transactional study-budget controls and recovery-aware multi-VM accounting, alongside representative multi-turn cost benchmarks and streaming load tests."
+        "Built a streaming consultation assistant with FastAPI and PostgreSQL. Measured costs over three runs of 16 test conversations and tested concurrent requests.",
+        "Analyse surveys, chatbot use and changes to shared drafts to trace how participants use AI during consultation."
       ]
     },
     {
       "id": "online-deliberation",
-      "title": "AI-Guided Online Deliberation",
-      "type": "Experimental analytics, NLP measurement and computational social science",
-      "description": "This project analyses how AI-selected argument nudges affect online political deliberation. Using a four-arm randomised experiment with 336 participants, the research pipeline combines surveys, 8,118 comments, behavioural logs and structured argument maps. It measures intervention uptake and discussion patterns, and integrates statistical analysis with LLM-based discourse annotation and blinded human validation.",
+      "area": "AI and civic participation",
+      "title": "AI-guided online deliberation",
+      "heading": "AI-guided online deliberation",
+      "description": "In a four-arm randomised study, 336 participants discussed urban speed limits in Switzerland. Three groups received prompts selected using different strategies. The fourth received no AI prompts. I analyse surveys, argument maps and discussion records to study which arguments participants take up and how participation varies across groups.",
       "cv_bullets": [
-        "Built a reproducible analysis pipeline for a four-arm randomised online-deliberation experiment covering 336 participants, 8,118 comments and 411,515 cleaned behavioural events.",
-        "Implemented argument-tree compliance analysis, pre-registered statistical testing and LLM-based discourse annotation with blinded human validation and H100/Slurm inference."
+        "Built a reproducible analysis pipeline for a four-arm randomised study with 336 participants and 8,118 comments.",
+        "Combine pre-registered statistical tests with analysis of argument uptake, participation patterns and feedback from participants."
       ]
     },
     {
       "id": "code-style-assessment",
-      "title": "LLM Code-Style Assessment and Human Evaluation",
-      "type": "Educational AI evaluation and annotation tooling",
-      "description": "This project investigates how LLM-generated feedback on Python code can be evaluated against human judgement. It combines assignment context, Pylint and schema-validated model outputs with a shared 26-criterion rubric. A human annotation application supports independent review and adjudication, while an evaluation engine compares model findings with consensus annotations using exact and overlap-aware line matching.",
+      "area": "AI and university assessment",
+      "title": "Evaluating feedback on Python code",
+      "heading": "Evaluating feedback on Python code",
+      "description": "I develop tools for evaluating AI feedback on Python assignments. Human markers review submissions independently and resolve disagreements. The software compares their agreed findings with model feedback, accounting for cases where the highlighted lines only partly overlap.",
       "cv_bullets": [
-        "Developed a Python code-style assessment pipeline integrating assignment context, Pylint and schema-validated feedback across OpenAI, Anthropic and local vLLM workflows.",
-        "Built a shared 26-criterion human–AI annotation framework with source-integrity checks, reviewer adjudication and exact/overlap-aware evaluation of line-level findings."
+        "Integrated Pylint, assignment specifications and structured model feedback in a Python code review workflow.",
+        "Built tools for independent marking, adjudication and line-by-line comparison of human and model feedback."
+      ]
+    },
+    {
+      "id": "genai-assessment",
+      "area": "AI and university assessment",
+      "title": "Generative AI in university assessment",
+      "heading": "Generative AI for grading and feedback",
+      "description": "I am conducting a scoping review of how educators and researchers use generative AI to assess university students’ work. I examine what students submit, how researchers judge the quality of grades and feedback, and which decisions remain with educators.",
+      "cv_bullets": [
+        "Conduct a scoping review of generative AI in university assessment, covering grading, feedback, evaluation methods and educators’ roles."
       ]
     }
   ],
@@ -84,19 +85,19 @@
     },
     {
       "group": "LLM adaptation and inference",
-      "items": "PyTorch, Hugging Face Transformers, PEFT/LoRA, QLoRA, vLLM, llama.cpp"
+      "items": "PyTorch, FSDP, Hugging Face Transformers, PEFT, QLoRA, Amazon SageMaker, vLLM and llama.cpp"
     },
     {
-      "group": "Retrieval and evaluation",
-      "items": "Dense retrieval, BM25, reranking, Neo4j/Cypher; FP8, AWQ and GGUF evaluation; structured-output and checkpoint-footprint analysis"
+      "group": "Retrieval and quantisation",
+      "items": "Knowledge graphs, Neo4j, Cypher, dense retrieval, BM25, reranking, FP8, AWQ and GGUF"
     },
     {
       "group": "Applications and data systems",
-      "items": "FastAPI, PostgreSQL, SQLite, SSE streaming, OpenAI and Anthropic API integration"
+      "items": "FastAPI, PostgreSQL, SQLite, server-sent events, OpenAI and Anthropic API integration"
     },
     {
       "group": "Experimental methods",
-      "items": "Controlled comparisons, counterfactual evaluation, paired bootstrap intervals, multiple-testing correction, human annotation and agreement analysis"
+      "items": "Benchmark design, error analysis, paired bootstrap intervals, multiple-testing correction, human annotation and agreement analysis"
     },
     {
       "group": "Research infrastructure",

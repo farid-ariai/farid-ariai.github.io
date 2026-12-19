@@ -3,9 +3,7 @@ title: "“Nearest Zero-point” Algorithm for Cooperative Robotic Search Missio
 collection: "publications"
 category: "manuscripts"
 permalink: "/publication/nearest-zero-point"
-date: "2017-01-01"
-# The date above is a Jekyll sorting key; only the publication year is asserted.
-date_precision: year
+date: "2017-03-01"
 authors: ["Aryai, V.", "Kharazi, M.", "Ariai, F."]
 venue: "IAES International Journal of Robotics & Automation"
 volume: "6"

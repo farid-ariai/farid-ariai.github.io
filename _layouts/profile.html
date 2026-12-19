@@ -1,0 +1,38 @@
+---
+layout: splash
+---
+<div class="profile-page">
+  <header class="profile-header">
+    {% if page.collection == 'publications' %}
+      <a class="profile-back" href="{{ '/publications/' | relative_url }}">← Publications</a>
+    {% else %}
+      <a class="profile-back" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+    {% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.lead %}<p class="profile-lead">{{ page.lead | escape }}</p>{% endif %}
+    {% if page.url == '/cv/' %}
+      <p>{{ site.data.research.profile | escape }}</p>
+      <nav class="profile-links" aria-label="CV and contact">
+        <a href="{{ '/files/Farid_Ariai_CV.pdf' | relative_url }}">Download CV (PDF)</a>
+        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      </nav>
+    {% elsif page.url == '/research/' %}
+      <nav class="profile-links" aria-label="Research areas">
+        {% assign areas = site.data.research.projects | group_by: 'area' %}
+        {% for area in areas %}<a href="#{{ area.name | slugify }}">{{ area.name | escape }}</a>{% endfor %}
+        <a href="{{ '/' | relative_url }}#research-interests">Research interests</a>
+      </nav>
+    {% elsif page.url == '/publications/' %}
+      <nav class="profile-links" aria-label="Publication profiles">
+        <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+        <a href="{{ site.author.orcid }}">ORCID</a>
+        <a href="{{ '/research/' | relative_url }}">Current research</a>
+      </nav>
+    {% endif %}
+  </header>
+  <div class="profile-body">
+    {{ content }}
+  </div>
+</div>
