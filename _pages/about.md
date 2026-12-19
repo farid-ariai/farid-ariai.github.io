@@ -2,6 +2,7 @@
 layout: splash
 permalink: /
 title: "Farid Ariai"
+contact_email: "farid.ariai35@gmail.com"
 description: "Farid Ariai is a PhD candidate at The University of Queensland working on information retrieval, language model evaluation and reasoning with evidence."
 redirect_from:
   - /about/
@@ -17,7 +18,7 @@ redirect_from:
     </div>
     <p class="profile-lead">I build information retrieval systems and evaluate large language models. I want to understand how these models reason with the evidence they find.</p>
     <nav class="profile-links" aria-label="Contact and academic profiles">
-      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="mailto:{{ page.contact_email }}">Email</a>
       <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
       <a href="{{ site.author.orcid }}">ORCID</a>
       <a href="https://github.com/{{ site.author.github }}">GitHub</a>
