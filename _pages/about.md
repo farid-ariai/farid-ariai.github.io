@@ -17,12 +17,12 @@ redirect_from:
     </div>
     <p class="profile-lead">I build information retrieval systems and evaluate large language models. I want to understand how these models reason with the evidence they find.</p>
     <nav class="profile-links" aria-label="Contact and academic profiles">
-      <a href="mailto:{{ site.author.email }}">Email</a>
-      <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
-      <a href="{{ site.author.orcid }}">ORCID</a>
-      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
-      <a href="{{ '/files/Farid_Ariai_CV.pdf' | relative_url }}">CV (PDF)</a>
+      <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i>Email</a>
+      <a href="{{ site.author.googlescholar | escape }}"><i class="fab fa-google-scholar fa-fw" aria-hidden="true"></i>Google Scholar</a>
+      <a href="{{ site.author.orcid }}"><i class="fab fa-orcid fa-fw" aria-hidden="true"></i>ORCID</a>
+      <a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github fa-fw" aria-hidden="true"></i>GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fab fa-linkedin fa-fw" aria-hidden="true"></i>LinkedIn</a>
+      <a href="{{ '/files/Farid_Ariai_CV.pdf' | relative_url }}"><i class="fas fa-file-pdf fa-fw" aria-hidden="true"></i>CV (PDF)</a>
     </nav>
   </header>
 
