@@ -1,15 +1,15 @@
 {
-  "profile": "I build search systems, fine-tune language models and evaluate how they use evidence. My PhD research spans information retrieval, knowledge graphs and model quantisation. My broader interests include agentic and multimodal AI and the development of open benchmarks for evaluating these systems.",
+  "profile": "My research focuses on information retrieval and the evaluation of large language models. I study how models use legal evidence and how fine-tuning and quantisation affect their answers.",
   "projects": [
     {
       "id": "legal-rag",
       "area": "Legal language models",
       "title": "Evidence retrieval for legal question answering",
       "heading": "Information retrieval and knowledge graphs",
-      "description": "I designed a legal knowledge graph in Neo4j and co-developed a retrieval-augmented generation (RAG) pipeline. I compared weighted graph queries with BM25 and dense retrieval on two collections of legal texts. One contains 772,001 passages for bar exam questions. The other contains 1.84 million statutes for housing law questions. I evaluated the evidence each method retrieved and the answers produced by seven language models.",
+      "description": "I compare knowledge graph queries, keyword search and dense retrieval for legal question answering. The study covers 772,001 bar exam passages and 1.84 million housing statutes. I evaluate how often each method retrieves the cited evidence and how often seven language models answer the questions correctly.",
       "cv_bullets": [
-        "Designed a legal knowledge graph in Neo4j and co-developed a retrieval-augmented generation pipeline with BM25, dense retrieval and reranking.",
-        "Evaluated retrieval and answer accuracy on 1,071 bar exam questions and on 4,584 HousingQA questions from 47 jurisdictions."
+        "Compared knowledge graph queries, BM25 and dense retrieval on 1,071 bar exam questions and 4,584 HousingQA questions from 47 jurisdictions.",
+        "Assessed retrieval of cited evidence separately from answer accuracy across seven language models."
       ]
     },
     {
@@ -17,10 +17,10 @@
       "area": "Legal language models",
       "title": "Quantisation and error analysis in legal language models",
       "heading": "Quantisation and model evaluation",
-      "description": "I built an evaluation framework for 48 checkpoints across six model configurations ranging from 7B to 72B parameters. I measured checkpoint size and tracked changes in individual answers on CaseHOLD and LEDGAR. I also compared how two automated judges classified the errors, including cases where models switched between two wrong answers.",
+      "description": "I examined how reducing numerical precision affected the size and predictions of 48 model checkpoints. I tracked changes in individual answers on CaseHOLD and LEDGAR, including switches between two wrong answers. I also compared how two automated judges classified the errors.",
       "cv_bullets": [
-        "Evaluated 48 model checkpoints from 7B to 72B parameters, tracking checkpoint size, CaseHOLD accuracy, LEDGAR macro-F1 and individual answer changes.",
-        "Compared vLLM and llama.cpp using identical model weights but different input limits for two Qwen model families."
+        "Evaluated 48 model checkpoints ranging from 7B to 72B parameters on CaseHOLD and LEDGAR.",
+        "Compared checkpoint sizes and tracked changes in individual predictions alongside accuracy and macro-F1."
       ]
     },
     {
@@ -28,10 +28,10 @@
       "area": "Legal language models",
       "title": "MJL-NER and legal entity supervision",
       "heading": "Fine-tuning with legal entity annotations",
-      "description": "I study whether training models to identify people, dates and legal references helps them select judicial holdings or classify legislation. In MJL-NER, I compare models trained to annotate passages with models trained to copy the same text. The collection contains 800 passages drawn equally from US court opinions and EU legislation.",
+      "description": "I am investigating whether learning to identify people, dates and legal references helps language models select judicial holdings or classify legislation. I compare models trained to annotate passages with models trained to copy the same text. The study uses 800 passages drawn equally from US court opinions and EU legislation.",
       "cv_bullets": [
-        "Fine-tuned Llama 3.1 8B across multiple GPUs using PyTorch FSDP on Amazon SageMaker. Co-developed QLoRA experiments on two 7B model families.",
-        "Test whether entity annotations help models on CaseHOLD and MultiEURLEX using a corpus of 800 passages from US court opinions and EU legislation."
+        "Investigating whether fine-tuning models to recognise legal entities improves judicial holding selection on CaseHOLD and legislative classification on MultiEURLEX.",
+        "Comparing entity annotation with copying the same text using a collection of 800 passages from US court opinions and EU legislation."
       ]
     },
     {
@@ -39,10 +39,9 @@
       "area": "AI and civic participation",
       "title": "AI-assisted drafting in Swiss public consultations",
       "heading": "AI assistance in Swiss public consultations",
-      "description": "I built software that lets participants ask questions and draft contributions during a Swiss public consultation. I now combine surveys with chatbot conversations, discussion posts and the editing history of shared drafts. I study who uses the tools, when they use them and whether wording from conversations appears in later contributions.",
+      "description": "I study how participants use an AI assistant during a Swiss public consultation. I compare survey responses with chatbot conversations, discussion posts and revisions to shared drafts to examine when people seek assistance and how they use the responses.",
       "cv_bullets": [
-        "Built a streaming consultation assistant with FastAPI and PostgreSQL. Measured costs over three runs of 16 test conversations and tested concurrent requests.",
-        "Analyse surveys, chatbot use and changes to shared drafts to trace how participants use AI during consultation."
+        "Analysing survey responses, chatbot conversations and revisions to shared drafts to study how participants use AI in a Swiss public consultation."
       ]
     },
     {
@@ -50,10 +49,9 @@
       "area": "AI and civic participation",
       "title": "AI-guided online deliberation",
       "heading": "AI-guided online deliberation",
-      "description": "In a four-arm randomised study, 336 participants discussed urban speed limits in Switzerland. Three groups received prompts selected using different strategies. The fourth received no AI prompts. I analyse surveys, argument maps and discussion records to study which arguments participants take up and how participation varies across groups.",
+      "description": "I study how the arguments people encounter shape online discussions. In a randomised study of Swiss speed limits, three groups received prompts selected using different strategies and a fourth received no AI prompts. I analyse participation and the arguments people take up in their replies.",
       "cv_bullets": [
-        "Built a reproducible analysis pipeline for a four-arm randomised study with 336 participants and 8,118 comments.",
-        "Combine pre-registered statistical tests with analysis of argument uptake, participation patterns and feedback from participants."
+        "Examining participation and responses to AI-selected arguments in a four-arm randomised study with 336 participants and 8,118 comments."
       ]
     },
     {
@@ -61,10 +59,9 @@
       "area": "AI and university assessment",
       "title": "Evaluating feedback on Python code",
       "heading": "Evaluating feedback on Python code",
-      "description": "I develop tools for evaluating AI feedback on Python assignments. Human markers review submissions independently and resolve disagreements. The software compares their agreed findings with model feedback, accounting for cases where the highlighted lines only partly overlap.",
+      "description": "I study how closely AI feedback on Python assignments agrees with human markers’ judgements. The comparison considers both the type of issue identified and the lines of code it concerns.",
       "cv_bullets": [
-        "Integrated Pylint, assignment specifications and structured model feedback in a Python code review workflow.",
-        "Built tools for independent marking, adjudication and line-by-line comparison of human and model feedback."
+        "Studying how closely AI feedback on Python assignments agrees with human markers on the type and location of code style issues."
       ]
     },
     {
@@ -72,36 +69,10 @@
       "area": "AI and university assessment",
       "title": "Generative AI in university assessment",
       "heading": "Generative AI for grading and feedback",
-      "description": "I am conducting a scoping review of how educators and researchers use generative AI to assess university students’ work. I examine what students submit, how researchers judge the quality of grades and feedback, and which decisions remain with educators.",
+      "description": "This scoping review is in progress. I am screening titles and abstracts for studies of generative AI in grading and feedback on university students’ work. The review examines how researchers evaluate these systems and what role educators play in assessment.",
       "cv_bullets": [
-        "Conduct a scoping review of generative AI in university assessment, covering grading, feedback, evaluation methods and educators’ roles."
+        "Scoping review in progress. Screening titles and abstracts for studies on the use of generative AI to grade university students’ work and provide feedback."
       ]
-    }
-  ],
-  "skills": [
-    {
-      "group": "Programming",
-      "items": "Python, SQL, Bash, JavaScript, C++"
-    },
-    {
-      "group": "LLM adaptation and inference",
-      "items": "PyTorch, FSDP, Hugging Face Transformers, PEFT, QLoRA, Amazon SageMaker, vLLM and llama.cpp"
-    },
-    {
-      "group": "Retrieval and quantisation",
-      "items": "Knowledge graphs, Neo4j, Cypher, dense retrieval, BM25, reranking, FP8, AWQ and GGUF"
-    },
-    {
-      "group": "Applications and data systems",
-      "items": "FastAPI, PostgreSQL, SQLite, server-sent events, OpenAI and Anthropic API integration"
-    },
-    {
-      "group": "Experimental methods",
-      "items": "Benchmark design, error analysis, paired bootstrap intervals, multiple-testing correction, human annotation and agreement analysis"
-    },
-    {
-      "group": "Research infrastructure",
-      "items": "Slurm, GPU/HPC workflows, tensor parallelism, Docker, resumable experiments and automated testing"
     }
   ]
 }

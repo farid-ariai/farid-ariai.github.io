@@ -2,7 +2,7 @@
 layout: profile
 title: "Curriculum vitae"
 permalink: /cv/
-description: "Farid Ariai’s experience in information retrieval, language model training, evaluation and research engineering."
+description: "Farid Ariai’s education, research in information retrieval and language model evaluation, publications and teaching experience."
 redirect_from:
   - /resume
   - /resume-json
@@ -20,8 +20,7 @@ redirect_from:
 
 *The University of Queensland · April 2024–Present*
 
-- Conduct research on legal retrieval, parameter-efficient model adaptation and post-training quantisation, with an emphasis on controlled evaluation and reproducible experiments.
-- Develop software for model training, inference and statistical evaluation on high-performance computing clusters.
+- Study how retrieval methods and model training affect legal question answering and document classification.
 - First author of a [survey of legal NLP](https://doi.org/10.1145/3777009) published in *ACM Computing Surveys*.
 
 ### Research Collaborator — Digital Deliberative Democracy (D3)
@@ -69,19 +68,9 @@ Tutor postgraduate students in Python programming, algorithmic thinking and soft
 **Software Developer**<br>
 *Neyestan Rayaneh, Mashhad, Iran · September 2015–January 2024*
 
-- Designed and maintained enterprise software systems.
-- Managed requirements, implementation, testing and deployment.
+## Languages
 
-## Technical skills
-
-<dl class="cv-skills">
-{% for skill in site.data.research.skills %}
-  <dt>{{ skill.group | escape }}</dt>
-  <dd>{{ skill.items | escape }}</dd>
-{% endfor %}
-</dl>
-
-**Languages:** Persian (native) and English (professional and academic proficiency).
+Persian (native) and English (professional and academic proficiency).
 
 ## Academic referees
 

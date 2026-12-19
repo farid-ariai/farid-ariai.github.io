@@ -77,7 +77,7 @@
 %% Profile
 \section{Profile}
 % BEGIN GENERATED PROFILE
-I build search systems, fine-tune language models and evaluate how they use evidence. My PhD research spans information retrieval, knowledge graphs and model quantisation. My broader interests include agentic and multimodal AI and the development of open benchmarks for evaluating these systems.
+My research focuses on information retrieval and the evaluation of large language models. I study how models use legal evidence and how fine-tuning and quantisation affect their answers.
 % END GENERATED PROFILE
 
 %% Education
@@ -94,8 +94,7 @@ Ranked first in cohort.
 \section{Research Experience}
 \role{PhD Researcher --- Legal NLP and LLM Evaluation}{The University of Queensland, Brisbane, Australia}{April 2024 -- Present}
 \begin{itemize}
-  \item Conduct research on legal retrieval, parameter-efficient model adaptation and post-training quantisation, with an emphasis on controlled evaluation and reproducible experiments.
-  \item Develop software for model training, inference and statistical evaluation on high-performance computing clusters.
+  \item Study how retrieval methods and model training affect legal question answering and document classification.
   \item First author of a \href{https://doi.org/10.1145/3777009}{survey of legal NLP} published in \textit{ACM Computing Surveys}.
 \end{itemize}
 
@@ -111,55 +110,52 @@ Ranked first in cohort.
 \begin{minipage}{\linewidth}
 \textbf{Evidence retrieval for legal question answering}
 \begin{itemize}
-  \item Designed a legal knowledge graph in Neo4j and co-developed a retrieval-augmented generation pipeline with BM25, dense retrieval and reranking.
-  \item Evaluated retrieval and answer accuracy on 1,071 bar exam questions and on 4,584 HousingQA questions from 47 jurisdictions.
+  \item Compared knowledge graph queries, BM25 and dense retrieval on 1,071 bar exam questions and 4,584 HousingQA questions from 47 jurisdictions.
+  \item Assessed retrieval of cited evidence separately from answer accuracy across seven language models.
 \end{itemize}
 \end{minipage}\par\vspace{6pt}
 
 \begin{minipage}{\linewidth}
 \textbf{Quantisation and error analysis in legal language models}
 \begin{itemize}
-  \item Evaluated 48 model checkpoints from 7B to 72B parameters, tracking checkpoint size, CaseHOLD accuracy, LEDGAR macro-F1 and individual answer changes.
-  \item Compared vLLM and llama.cpp using identical model weights but different input limits for two Qwen model families.
+  \item Evaluated 48 model checkpoints ranging from 7B to 72B parameters on CaseHOLD and LEDGAR.
+  \item Compared checkpoint sizes and tracked changes in individual predictions alongside accuracy and macro-F1.
 \end{itemize}
 \end{minipage}\par\vspace{6pt}
 
 \begin{minipage}{\linewidth}
 \textbf{MJL-NER and legal entity supervision}
 \begin{itemize}
-  \item Fine-tuned Llama 3.1 8B across multiple GPUs using PyTorch FSDP on Amazon SageMaker. Co-developed QLoRA experiments on two 7B model families.
-  \item Test whether entity annotations help models on CaseHOLD and MultiEURLEX using a corpus of 800 passages from US court opinions and EU legislation.
+  \item Investigating whether fine-tuning models to recognise legal entities improves judicial holding selection on CaseHOLD and legislative classification on MultiEURLEX.
+  \item Comparing entity annotation with copying the same text using a collection of 800 passages from US court opinions and EU legislation.
 \end{itemize}
 \end{minipage}\par\vspace{6pt}
 
 \begin{minipage}{\linewidth}
 \textbf{AI-assisted drafting in Swiss public consultations}
 \begin{itemize}
-  \item Built a streaming consultation assistant with FastAPI and PostgreSQL. Measured costs over three runs of 16 test conversations and tested concurrent requests.
-  \item Analyse surveys, chatbot use and changes to shared drafts to trace how participants use AI during consultation.
+  \item Analysing survey responses, chatbot conversations and revisions to shared drafts to study how participants use AI in a Swiss public consultation.
 \end{itemize}
 \end{minipage}\par\vspace{6pt}
 
 \begin{minipage}{\linewidth}
 \textbf{AI-guided online deliberation}
 \begin{itemize}
-  \item Built a reproducible analysis pipeline for a four-arm randomised study with 336 participants and 8,118 comments.
-  \item Combine pre-registered statistical tests with analysis of argument uptake, participation patterns and feedback from participants.
+  \item Examining participation and responses to AI-selected arguments in a four-arm randomised study with 336 participants and 8,118 comments.
 \end{itemize}
 \end{minipage}\par\vspace{6pt}
 
 \begin{minipage}{\linewidth}
 \textbf{Evaluating feedback on Python code}
 \begin{itemize}
-  \item Integrated Pylint, assignment specifications and structured model feedback in a Python code review workflow.
-  \item Built tools for independent marking, adjudication and line-by-line comparison of human and model feedback.
+  \item Studying how closely AI feedback on Python assignments agrees with human markers on the type and location of code style issues.
 \end{itemize}
 \end{minipage}\par\vspace{6pt}
 
 \begin{minipage}{\linewidth}
 \textbf{Generative AI in university assessment}
 \begin{itemize}
-  \item Conduct a scoping review of generative AI in university assessment, covering grading, feedback, evaluation methods and educators' roles.
+  \item Scoping review in progress. Screening titles and abstracts for studies on the use of generative AI to grade university students' work and provide feedback.
 \end{itemize}
 \end{minipage}\par\vspace{6pt}
 % END GENERATED PROJECTS
@@ -181,7 +177,6 @@ Ranked first in cohort.
 % END GENERATED PUBLICATIONS
 
 %% Teaching experience
-\clearpage
 \section{Teaching Experience}
 \role{Tutor --- CSSE7030: Introduction to Programming}{The University of Queensland, Brisbane}{July 2025 -- Present}
 \begin{itemize}
@@ -191,24 +186,9 @@ Ranked first in cohort.
 %% Industry experience
 \section{Industry Experience}
 \role{Software Developer}{Neyestan Rayaneh, Mashhad, Iran}{September 2015 -- January 2024}
-\begin{itemize}
-  \item Designed and maintained enterprise software systems.
-  \item Managed requirements, implementation, testing and deployment.
-\end{itemize}
 
-%% Technical skills
-\section{Technical Skills}
-% BEGIN GENERATED SKILLS
-\begin{itemize}
-  \item \textbf{Programming:} Python, SQL, Bash, JavaScript, C++
-  \item \textbf{LLM adaptation and inference:} PyTorch, FSDP, Hugging Face Transformers, PEFT, QLoRA, Amazon SageMaker, vLLM and llama.cpp
-  \item \textbf{Retrieval and quantisation:} Knowledge graphs, Neo4j, Cypher, dense retrieval, BM25, reranking, FP8, AWQ and GGUF
-  \item \textbf{Applications and data systems:} FastAPI, PostgreSQL, SQLite, server-sent events, OpenAI and Anthropic API integration
-  \item \textbf{Experimental methods:} Benchmark design, error analysis, paired bootstrap intervals, multiple-testing correction, human annotation and agreement analysis
-  \item \textbf{Research infrastructure:} Slurm, GPU/HPC workflows, tensor parallelism, Docker, resumable experiments and automated testing
-  \item \textbf{Languages:} Persian (native) and English (professional and academic proficiency)
-\end{itemize}
-% END GENERATED SKILLS
+\section{Languages}
+Persian (native) and English (professional and academic proficiency).
 
 %% Academic referees
 \section{Academic Referees}
